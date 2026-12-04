@@ -1,19 +1,13 @@
 ---
 title: "Budgies"
-description: "Expense tracker for myself"
+description: "Expense tracker"
 status: active
 weight: 10
 ---
 
 {{< carousel label="Budgies screenshots" titles="Budgies cash flow chart and category breakdown|Budgies transaction list and filters|Budgies transaction categorization and automatic rules|Budgies bank statement imports and import history|Budgies accounts and bank connections" images="images/dashboard-cash-flow.png,images/dashboard-transactions.png,images/category-and-rules.png,images/import-transactions.png,images/accounts-and-connections.png" >}}
 
-## Project status: Active
-
-- First commit: August 2026
-- Target Audience: me, app running locally
-- 1,113 transactions logged
-
-*As of November 2026*
+## Project status: Active (Aug 2026 - current)
 
 ## Overview
 
