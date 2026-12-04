@@ -5,7 +5,7 @@ status: active
 weight: 5
 ---
 
-{{< carousel label="Crate screenshots" titles="Crate music library and audio player|DJ Graph and transition notes|Crate download|Crate tagging|Crate completed download" images="images/library.png,images/dj-graph.png,images/download.png,images/tagging.png,images/done.png" >}}
+{{< carousel label="Crate screenshots" titles="Crate music library and audio player|DJ Graph and transition notes|Crate download|Crate tagging|Crate completed download" images="images/library.png,images/dj-graph.png,images/bookmark.png,images/artist.png,images/genre.png,images/download.png,images/done.png" >}}
 
 ## Project status: Active (Aug 2025 - current)
 
