@@ -2,8 +2,6 @@
 title: "What I Learned Tracking My Claude Bill"
 date: 2026-12-25T12:00:00-07:00
 draft: false
-aliases:
-  - /posts/reducing-my-claude-bill/
 ---
 Sharing some of my learnings to reduce Claude bill after tracking my usage over the past week.
 
